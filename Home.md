@@ -37,7 +37,7 @@
 
 ### ตัวอย่างหน้า Google Sheet เวลาที่เซนเซอร์และตัววัดอุณหภูมิวัดข้อมูลได้
 
-
+![](https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/ex2.png)
 
 ## Members
 |         |Name|Github Username|StudentID|
