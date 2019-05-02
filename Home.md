@@ -1,12 +1,10 @@
 # Mini Project: Data Collecting From Sensor
-
-
   สวัสดีครับ ชิ้นงานนี้ได้มีแนวคิดริเริ่มมาจาก ถ้าเราอยากจะนับจำนวนคนโดยที่เราไม่ต้องมานับเอง จะใช้วิธีไหนได้บ้าง
 จึงเกิดออกมาเป็นโปรเจคนี้ขึ้นมา โดยเราจะให้เซ็นเซอร์ของเราเป็นตัวนับให้ แล้วนำข้อมูลที่ได้จากเซ็นเซอร์นั้นเก็บไว้
 ในgoogle sheet ได้ ซึ่งข้อมูลที่ได้เราก็สามารถนำไปประกอบการวิเคราะห์ในหลายๆอย่างได้อีก 
 ลองเชิญชมคลิปตัวอย่างดูครับ
 
-# Video Present สาธิตวิธีการใช้งาน
+## Video Present สาธิตวิธีการใช้งาน
 
 ## Equipment อุปกรณ์ที่ใช้การจัดทำ
 
@@ -40,8 +38,19 @@
 ### ตัวอย่างหน้า Google Sheet เวลาที่เซนเซอร์และตัววัดอุณหภูมิวัดข้อมูลได้
 
 ## Members
+|         |Name|Github Username|StudentID|
+|------|-----|------|------|
+|         |Tanawat Kemwatcharalert|        |61070074|
+|         |Phawinee Thongbor|        |61070163|
+|         |Wasitpol Jongmanasjaroean|        |61070204|
+|         |Soipachara Mekalai|           |61070235|
 
-
+## Assistant Teacher
+|         |Name|Lastname|
+|-------|------|-------|
+|         |Asst. Prof. Dr.kitsuchart|pasupa| 
+|         |Asst. Prof. Dr.Panwit|Tuwanut|
+Readme.md และ Source codeนี้ เป็นส่วนหนึ่งของวิชา การสร้างโปรแกรมคอมพิวเตอร์ Computer Programming หลักสูตรวิทยาศาสตร์บัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ ภาคเรียนที่ 2 ปีการศึกษา 2561 คณะเทคโนโลยีสารสนเทศ IT (Faculty of Information Technology, KMITL) สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง
 
 
 
