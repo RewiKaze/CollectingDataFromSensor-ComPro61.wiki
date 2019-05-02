@@ -40,16 +40,19 @@
 ## Members
 |         |Name|Github Username|StudentID|
 |------|-----|------|------|
-|         |Tanawat Kemwatcharalert|  [@Zimbo333](https://github.com/Zimbo333)      |61070074|
-|         |Phawinee Thongbor| [@faiifu](https://github.com/Faiifu)       |61070163|
-|         |Wasitpol Jongmanasjaroean|  [@RewiKaze](https://github.com/RewiKaze)      |61070204|
-|         |Soipachara Mekalai| [@soipachara43](https://github.com/soipachara43)          |61070235|
+|       ![](https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/%E0%B8%99%E0%B8%B4%E0%B8%A72.jpg)  |Tanawat Kemwatcharalert|  [@Zimbo333](https://github.com/Zimbo333)      |61070074|
+|       ![](https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/%E0%B8%9D%E0%B9%89%E0%B8%B2%E0%B8%A22.jpg)  |Phawinee Thongbor| [@faiifu](https://github.com/Faiifu)       |61070163|
+|      ![]( https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/%E0%B8%A3%E0%B8%B4%E0%B8%A72.jpg)   |Wasitpol Jongmanasjaroean|  [@RewiKaze](https://github.com/RewiKaze)      |61070204|
+|     ![](https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/%E0%B8%95%E0%B8%AD%E0%B8%872.jpg)    |Soipachara Mekalai| [@soipachara43](https://github.com/soipachara43)          |61070235|
 
 ## Assistant Teacher
 |         |Name|Lastname|
 |-------|------|-------|
-|         |Asst. Prof. Dr.kitsuchart|pasupa| 
-|         |Asst. Prof. Dr.Panwit|Tuwanut|
+|      ![](https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/T.ong2.jpg)   |Asst. Prof. Dr.kitsuchart|pasupa| 
+|       ![]( https://github.com/RewiKaze/CollectingDataFromSensor-ComPro61/blob/master/%E0%B8%A3%E0%B8%B9%E0%B8%9B/T.panwit.jpg)  |Asst. Prof. Dr.Panwit|Tuwanut|
+
+
+
 Readme.md และ Source codeนี้ เป็นส่วนหนึ่งของวิชา การสร้างโปรแกรมคอมพิวเตอร์ Computer Programming หลักสูตรวิทยาศาสตร์บัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ ภาคเรียนที่ 2 ปีการศึกษา 2561 คณะเทคโนโลยีสารสนเทศ IT (Faculty of Information Technology, KMITL) สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง
 
 
